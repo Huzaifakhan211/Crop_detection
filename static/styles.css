@@ -1,0 +1,42 @@
+body {
+            background-image: url("farm1.jpg");
+            background-size: cover;
+            font-family: 'Open Sans Condensed', sans-serif;
+            margin: 100px auto;
+            width: 500px;
+            color: white;
+        }
+
+        h1 {
+            text-align: center;
+            font-family: 'Pacifico', cursive;
+            margin-bottom: 30px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px 20px;
+            margin: 10px 0;
+            box-sizing: border-box;
+            border: none;
+            border-bottom: 4px solid black;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px 40px;
+            text-align: center;
+            display: block;
+            font-size: 16px;
+            margin: 20px auto;
+            border: none;
+            cursor: pointer;
+        }
+
+        #predi {
+            text-align: center;
+            color: white;
+            margin-top: 50px;
+        }
